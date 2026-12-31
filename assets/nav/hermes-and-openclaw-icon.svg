@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 36 28" width="36" height="28" role="img" aria-labelledby="t">
+ <title id="t">Hermes and OpenClaw</title>
+ <rect x=".5" y=".5" width="27" height="27" rx="7" fill="#F0FBF7" stroke="#ACE1D1"/>
+ <g transform="translate(4 4) scale(.55556)" stroke="#007556" stroke-width="2.3" stroke-linejoin="round" stroke-linecap="round">
+  <path d="M12 3V10M24 3V10M18 26V29Q18 33 23 33H28" fill="none"/>
+  <path d="M7 12H29V16A11 11 0 0 1 7 16Z" fill="white"/>
+  <rect x="4" y="9" width="28" height="5" rx="2.5" fill="#90EACA"/>
+  <path d="M12 19H14M22 19H24M16 22Q18 24 20 22" fill="none" stroke-width="1.8"/>
+ </g>
+</svg>

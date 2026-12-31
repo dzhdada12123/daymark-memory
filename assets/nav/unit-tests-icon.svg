@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 36 28" width="36" height="28" role="img" aria-labelledby="t">
+ <title id="t">Unit tests</title>
+ <rect x=".5" y=".5" width="27" height="27" rx="7" fill="#F1F7FF" stroke="#BDD5FA"/>
+ <g transform="translate(4 4) scale(.55556)" stroke="#125CDC" stroke-width="2.3" stroke-linejoin="round" stroke-linecap="round">
+  <path d="M18 2 32 7V16Q32 27 18 34Q4 27 4 16V7Z" fill="#A0DFFF"/>
+  <path d="M18 6 28 10V16Q28 24 18 29Z" fill="white" stroke="none"/>
+  <path d="M11 17 16 22 25 12" fill="none" stroke-width="3.1"/>
+ </g>
+</svg>

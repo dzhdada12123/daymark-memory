@@ -1,0 +1,34 @@
+[build-system]
+requires = ["setuptools>=77.0.3"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "daymark-memory"
+version = "0.5.0rc2"
+requires-python = ">=3.11"
+license = "MIT"
+license-files = ["LICENSE"]
+description = "Time-aware local memory for personal agents, with Hermes and OpenClaw plugins"
+readme = "README.md"
+authors = [{name = "Daymark Memory contributors"}]
+keywords = ["agent", "memory", "sqlite", "hermes", "openclaw"]
+classifiers = [
+    "Operating System :: OS Independent",
+    "Programming Language :: Python :: 3 :: Only",
+    "Topic :: Database",
+]
+
+[project.urls]
+Homepage = "https://github.com/dzhdada12123/daymark-memory"
+Issues = "https://github.com/dzhdada12123/daymark-memory/issues"
+
+[project.scripts]
+daymark = "daymark_memory.daymark:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+include = ["daymark_memory*"]
+namespaces = false
+
+[tool.setuptools.package-data]
+"daymark_memory.connectors" = ["LICENSE", "hermes/plugin.yaml", "openclaw/*.cjs", "openclaw/*.json"]

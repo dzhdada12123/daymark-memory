@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 36 28" width="36" height="28" role="img" aria-labelledby="t">
+ <title id="t">Benchmarks</title>
+ <rect x=".5" y=".5" width="27" height="27" rx="7" fill="#F7F4FF" stroke="#D6C7F9"/>
+ <g transform="translate(4 4) scale(.55556)" stroke="#7140C7" stroke-width="2.3" stroke-linejoin="round" stroke-linecap="round">
+  <rect x="3" y="21" width="7" height="11" rx="1.6" fill="white"/>
+  <rect x="14.5" y="14" width="7" height="18" rx="1.6" fill="#D8C1FF"/>
+  <rect x="26" y="4" width="7" height="28" rx="1.6" fill="#D8C1FF"/>
+  <path d="M4 7H12M8 3V11" stroke="#C16011" stroke-width="1.8"/>
+ </g>
+</svg>

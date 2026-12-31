@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 36 28" width="36" height="28" role="img" aria-labelledby="t">
+ <title id="t">Token efficiency</title>
+ <rect x=".5" y=".5" width="27" height="27" rx="7" fill="#F0FBF7" stroke="#ACE1D1"/>
+ <g transform="translate(4 4) scale(.55556)" stroke="#007556" stroke-width="2.3" stroke-linejoin="round" stroke-linecap="round">
+  <circle cx="18" cy="18" r="15.5" fill="#90EACA"/>
+  <circle cx="18" cy="18" r="12" fill="white" stroke="none"/>
+  <path d="M21 8 11 20H17L15 28 25 16H19Z" fill="#90EACA" stroke-width="1.9"/>
+ </g>
+</svg>

@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 36 28" width="36" height="28" role="img" aria-labelledby="t">
+ <title id="t">Quickstart</title>
+ <rect x=".5" y=".5" width="27" height="27" rx="7" fill="#F1F7FF" stroke="#BDD5FA"/>
+ <g transform="translate(4 4) scale(.55556)" stroke="#125CDC" stroke-width="2.3" stroke-linejoin="round" stroke-linecap="round">
+  <path d="M11 16 5 16 2 21 10 23M20 25 20 31 15 34 13 26" fill="#A0DFFF"/>
+  <path d="M8 21C11 12 21 3 33 3C33 15 24 25 15 28Z" fill="white"/>
+  <path d="M22 6Q27 3 33 3Q33 9 30 14Z" fill="#A0DFFF"/>
+  <circle cx="20.4" cy="15.6" r="3.5" fill="#A0DFFF"/>
+  <path d="M9 27Q4 26 3 33Q10 32 9 27Z" fill="#FFD568" stroke="#B65009" stroke-width="1.7"/>
+ </g>
+</svg>

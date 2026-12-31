@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 36 28" width="36" height="28" role="img" aria-labelledby="t">
+ <title id="t">Architecture</title>
+ <rect x=".5" y=".5" width="27" height="27" rx="7" fill="#F7F4FF" stroke="#D6C7F9"/>
+ <g transform="translate(4 4) scale(.55556)" stroke="#7140C7" stroke-width="2.3" stroke-linejoin="round" stroke-linecap="round">
+  <path d="M18 12V18M7 24V18H29V24M18 18V24" fill="none"/>
+  <rect x="11" y="3" width="14" height="9" rx="3" fill="#D8C1FF"/>
+  <rect x="2" y="24" width="9" height="8" rx="2" fill="white"/>
+  <rect x="13.5" y="24" width="9" height="8" rx="2" fill="#D8C1FF"/>
+  <rect x="25" y="24" width="9" height="8" rx="2" fill="white"/>
+ </g>
+</svg>
