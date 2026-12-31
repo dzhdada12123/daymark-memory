@@ -1,0 +1,6 @@
+name: daymark-ledger
+version: 1.0.0
+description: Read approved local Daymark memories alongside Hermes memory.
+provides_tools:
+  - daymark_search
+  - daymark_read
