@@ -1,0 +1,8 @@
+{
+  "id": "daymark-ledger",
+  "name": "Daymark Memory",
+  "description": "Read personal facts and conversation excerpts from a local Daymark profile.",
+  "categories": ["memory"],
+  "contracts": { "tools": ["daymark_search", "daymark_read"] },
+  "configSchema": { "type": "object", "properties": {}, "additionalProperties": false }
+}

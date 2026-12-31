@@ -1,0 +1,7 @@
+{
+  "name": "daymark-ledger",
+  "version": "0.1.0",
+  "private": true,
+  "license": "MIT",
+  "openclaw": { "extensions": ["./index.cjs"] }
+}
